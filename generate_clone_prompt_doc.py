@@ -3,6 +3,8 @@ from docx import Document
 from docx.shared import Pt
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "Wedify_Clone_Rebuild_Prompt.docx"
 
